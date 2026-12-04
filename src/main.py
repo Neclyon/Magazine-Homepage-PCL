@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 OUTPUT = REPO / "output" / "Custom.xaml"
 AXAML_OUTPUT = REPO / "output" / "Custom.axaml"
+DEEPDIVES_OUTPUT = REPO / "output" / "deep-dives"
 INI = REPO / "output" / "Custom.xaml.ini"
 
 
@@ -34,6 +35,7 @@ def main() -> int:
     env = os.environ.copy()
     env["MAGAZINE_VERSION_ID"] = f"{date}:{digest[:7]}"
     env["MAGAZINE_AXAML_OUT"] = str(AXAML_OUTPUT)
+    env["MAGAZINE_DEEPDIVES_DIR"] = str(DEEPDIVES_OUTPUT)
 
     result = subprocess.run(
         [

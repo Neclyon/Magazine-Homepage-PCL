@@ -5,6 +5,9 @@
         <TabItem Header="中文 MCW 特色条目" Style="{StaticResource TabItemStyle}">
             ${$Card|wiki_featured}
         </TabItem>
+        <TabItem Header="博文专栏" Style="{StaticResource TabItemStyle}">
+            ${$Card|deep_dives}
+        </TabItem>
         <TabItem Header="新闻专栏" Style="{StaticResource TabItemStyle}">
             <StackPanel>
                 <local:MyHint Margin="0,0,0,6" Theme="Yellow" Text="⚠️ &quot;最新版本&quot; 板块每日中午 12:00 同步，请注意时效性。" />
