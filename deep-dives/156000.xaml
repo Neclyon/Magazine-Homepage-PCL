@@ -1,0 +1,158 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 156000 生成（SPXXKLP 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="本月方块：黏性活塞" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本文内容按照 CC BY-NC-SA 4.0 协议进行授权，<Bold>转载本帖时须注明</Bold><Bold>原作者</Bold><Bold>以及</Bold><Bold>本帖地址</Bold>。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Block of the Month: Sticky Piston</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">本月方块：黏性活塞</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">A pusher and a puller!</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">推拉能手！</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">When it comes down to it, most of Minecraft is really about moving blocks around. You pick up a resource in one place, maybe convert it into a new substance with a crafting bench, and put it down somewhere else.</TextBlock>
+            <TextBlock Margin="0,0,0,4">说到底，Minecraft 的大多数内容就是到处移动方块。你在某个地方捡起一块资源，也许会用工作台把它做成新物品，然后把它放在其他地方。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">But what if I told you that there was a magic way that you can set up machines to move blocks around for you? You’d be free! Free to spend your time doing other things, like exploring or potion brewing or enchanting or pig riding. Our block of the month is the sticky piston, and it’s gonna make your dreams come true.</TextBlock>
+            <TextBlock Margin="0,0,0,4">但如果我告诉你有这么个神奇的方式，你能设置机器去移动你周围的方块呢？你会更自由的！自由地去花时间做别的事情，像是探索、或是酿造药水、或是附魔、抑或是来个骑猪旅途。咱们的本月方块便是黏性活塞，它能助你美梦成真。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Here’s how it works. First, make a piston with some wood, iron, cobble and redstone. Second, squish a slime ball on the top of it to make the surface sticky. Third, put it on the ground, facing the block you want to move. Fourth, apply a redstone signal. Then boom! Your block will move all on its own. Flip the redstone signal and it’ll move right back where it came from.</TextBlock>
+            <TextBlock Margin="0,0,0,4">以下是它的运作原理。第一，用一些木板、铁、圆石和红石制作一个活塞。第二，在活塞顶上压一个黏液球来合成出黏性活塞。第三，把它放在地上，且对准你想移动的方块。第四，激活红石信号。然后砰！你的方块便会自己移动了。改变红石信号，它就会回到原来的位置。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">There’s just one catch. Sticky pistons can only move things a distance of a single block. Should have led with that? Maybe. But that doesn’t mean they’re not useful! Au contraire, my friend. Sticky pistons can be used to make hidden doors, or traps. To automate crop harvesting or water flow on farms. To swap between decorative blocks in creative builds. Or to hide a chest full of your most valuable possessions.</TextBlock>
+            <TextBlock Margin="0,0,0,4">只有一个问题。黏性活塞只能移动单个方块的距离。这应该主导话题吗？也许吧。但这也并不意味着他们就没用！正相反，我的朋友。黏性活塞可以用于制作隐藏门，或是陷阱。它可以使农场上的作物收割或水流动自动化，可以在富有创意的建筑里彼此调换几个装饰性方块，又可以隐藏一个装满了你珍贵物品的箱子。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">To be extra advanced, try pushing more than one block at once. You can use slime or honey blocks to glue things together up to a limit of 12 blocks, allowing you to move large structures with a single piston. Play around with them a bit and you’ll no doubt come up with zillions more ideas.</TextBlock>
+            <TextBlock Margin="0,0,0,4">为了更加高级，试着一次推动多个方块。你可以用黏液块或者蜂蜜块把方块黏在一起，上限为12个方块，这样你就可以用单个活塞去移动一个巨大的结构。再多把玩一下它们，你无疑能有更多奇思妙想。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-ingame2.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stickypiston-ingame2.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Be aware that there are a few blocks which can’t be pushed or pulled by sticky pistons. I’m not sure why. It might be something to do with quantum physics. You won’t be able to move bedrock, obsidian, spawners, jukeboxes, portal frames, or anything made of sculk. Most fragile things – like plants, eggs, and redstone circuitry – will just break when pushed.</TextBlock>
+            <TextBlock Margin="0,0,0,4">要注意有一部分方块不能被黏性活塞推拉。我不确定为什么。这可能与量子力学有关。你不能用活塞移动基岩、黑曜石、刷怪笼、唱片机、末地传送门框架、或是任何幽匿系列的方块。更多易碎的东西 – 像是植物、各种蛋（龙蛋、海龟蛋等，嗅探兽蛋可被推动，译者注）、红石电路 – 推动时将会被破坏。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Also, we need to give credit where it’s due: pistons originally started off as a mod created for Java Minecraft by Hippoplatimus. There was also some work done on the same problem by DiEvAl. They both offered their code to Jeb, who rewrote itand brought it into the game in Beta 1.7, released in June 2011.</TextBlock>
+            <TextBlock Margin="0,0,0,4">与此同时，我们也要给予值得的荣誉：活塞原先作为 Hippoplatimus 制作的模组加入到 Java 版 Minecraft 中。DiEvAl 也针对同一问题进行了工作。两人都将代码提供给了 Jeb ，他于 Beta 1.7 将活塞重写进了游戏，并在2011年7月发行。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Today, sticky pistons remain the perfect tool for moving things in Minecraft. As long as you only need to move them a distance of one block. More than that, and it’s probably best to just do it yourself.</TextBlock>
+            <TextBlock Margin="0,0,0,4">今天，黏性活塞仍然是 Minecraft 中移动方块的极佳工具。只要你移动方块一个单位距离。超过这个距离，那最好还是你亲自去做。</TextBlock>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-156000-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="n00bt1m" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-05" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2025-01-23" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

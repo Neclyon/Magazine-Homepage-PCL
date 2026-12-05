@@ -1,0 +1,363 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 45621 生成（SPXX v2 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/froqquiz_question_header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/froqquiz_question_header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="你是什么蛙？" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本帖最后由 NetheriteX1 于 2022-6-17 06:08 编辑</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">WHICH FROG ARE YOU?</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">你是什么蛙？</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Amphibious answers await!</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">两栖动物们的答案在等着你们呐!</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Have you discovered all the frogs that joined Minecraft in The Wild Update? These amphibians are not only adorable, but they are also the first mob to grow into an adult from a completely different baby mob. That’s right, tadpoles are not only unique, but their tiny size makes them bucket friendly and also really, really, really, cute. While you may want to bring them all over the world for a “try not to cry when you realize how precious they are what do you mean I’ve already lost” competition, there is another benefit to breeding frogs in different areas. You get different frogs! I am not here to explain the science to you. No, dear reader. This is much more important. Whether or not you have already bred an entire city of frogs or have yet to meet one, we must discover which frog you would be if you also started out as a tadpole. No more questions, let’s hop in!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你在荒野更新中发现所有新加入的青蛙了吗？这些两栖动物们不仅可爱，而且他们也是游戏中第一个从样子完全不同的宝宝长大的生物。当然，不仅仅是独特的蝌蚪，而且小小的体型使得它们可以被装在水桶里面（原文：它们微小的体积对水桶很友好），而且真的真的真的很可爱。你可能会想去带着它们满世界进行「尽量不要被他们萌哭诶什么叫我迷路了」挑战。在不同的地区繁殖青蛙还有另一个好处，你会得到不同种类的青蛙！我才不是来这里给你讲科学的。不，亲爱的读者，这很重要。无论你是否养了一整个城市的青蛙，或者一只都没遇到，我们必须知道如果你也是一只蝌蚪的话，你会长成什么青蛙。没问题了，让我们一起（像青蛙一样）蹦蹦跳跳吧！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Describe your ideal Saturday.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">描述一下你理想中的周六.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">A: Grab a few slimes, hop around a swamp, and take it easy.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">A: 抓几个史莱姆，在沼泽蹦上几圈，然后放放松。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">B: A big slime brunch before you bask in the sun for the rest of the day.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">B: 日落前在阳光下吃一顿史莱姆大餐。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">C: Fill your pockets with slime and then hit the slopes, the S in Saturday stands for skiing!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">C: 塞一满背包的史莱姆，然后去滑雪，星期六的S代表滑雪！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">D: Collect as much slime as you can, you never know who might need some!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">D: 尽可能的多收集史莱姆，你永远不知道谁可能会需要一些（史莱姆）！#（游戏里的青蛙把这玩意当饭吃）</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Travel time! What do you fill the chest on your boat with?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">旅行时间到！你在船上的箱子里都塞了些什么?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">A: Plenty of mud blocks, mangrove blocks, propagules, and some buckets. You can make any area a temporary swamp with the right décor.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">A: 一大堆泥巴，红树制的方块，红树胎生苗，还有一些桶。（只要你想）你可以做一些合适的装饰来把任何地区变成一个临时的沼泽</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">B: Can you store sunshine in a chest? No? What about fire? Fine, my chest will be empty until someone figures out how to scoop some rays up in a bucket.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">B: 你能把阳光装进箱子里吗？不能？那火呢？算啦，在有人想出怎么用桶舀上一些阳光之前，我会一直让箱子保持空空的状态。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">C: Snowballs, snowballs, snowballs!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">C: 雪球，雪球，还是雪球！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">D: Anything. Everything. Whatever I can find, I’m going to grab it!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">D: 不管什么东西，只要是我能找到的，我都会抓到他！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">What is your ideal biome to vacation in?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你理想中用来度假生物群系是什么?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">A: Any swamp – nothing beats a swamp. Water? Check. Flora? Check. Fauna? Check. Mangrove trees? In some cases, check!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">A: 任何的沼泽我都可——没有什么比沼泽好。水？√  植物？√ 动物？√ 红树林？ √ 在一些情况下，√就对了！ （这里应该是一个沼泽环境清单</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">B: The Nether – the heat, the delicious magma cubes, the abundance of lava. What’s not to love? What do you mean I can’t stay overnight? Fine, the desert will have to do.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">B: 下界——热乎乎的美味的岩浆块，充足的岩浆。有什么不值得喜欢的呢？啊你说我不能在这里过夜？那行吧，沙漠也不是不可以接受</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">C: Ice, ice, biome – an area full of snow, ice, and cold baths is the refreshing tonic you crave!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">C: 冰雪生物群系—— 一个充满冰雪的地方，冰水浴是你渴望得到的清爽补品</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">D: Oh, they’re all so nice! But if I have to pick, a lush forest biome would be lovely.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">D: 啊，它们都很好啊！如果硬要我选一个的话，我觉得繁茂的森林群系可能比较可爱。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Where do you lay your eggs?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你准备在哪产卵?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">A: Any swamp will do, I’m not picky and neither are my babies.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">A: 是个沼泽就行。我不挑，我的崽也不挑。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">B: Wherever the temperature is high, possibly even tropical. I want my tadpoles to swim into a warm embrace.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">B: 温度比较高的地方吧，甚至热带地区也可以，我希望我的小蝌蚪能游入温暖的怀抱</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">C: A snowy biome would be ideal, so my tadpoles get a fresh, crisp start to their lives.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">C: 我理想中的是一个冰雪覆盖的生物群系，这样我的小蝌蚪们将会拥有一个清新、凉爽的生活</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">D: Is there a noteblock nearby? That would be perfect!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">D: 这里有一个音符盒吗？好耶！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">It’s dark in here!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">这里太黑了!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">A: Light up the night with an ochre froglight block!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">A: 用赭黄蛙明灯照亮黑夜吧!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">B: Light up the night with a pearlescent froglight block!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">B: 我将用珠光蛙明灯刺破黑暗的胸膛！（原文：用珠光蛙明灯照亮黑夜吧!）</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">C: Light up the night with a verdant froglight block!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">C: 用青翠蛙明灯照亮黑夜吧</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">D: Find some torches, they’re always getting left behind.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">D: 找点火把来把，它们通常被丢在后面</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">DRUMROLL, PLEASE!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">完结撒花！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">MOSTLY A: YOU ARE A TEMPERATE FROG!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">如果全是A: 你是一只橙色青蛙!</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Temperate%20frog%20in%20swamp%20biome.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Temperate%20frog%20in%20swamp%20biome.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You are an instant classic. When people think of swamps, they will always associate them with you, the temperate frog. Your majestic aura allows you to become one with the mangrove trees, and your calm disposition helps you fit in with the down-to-earth mud blocks.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你是经典中的经典。当人们想到沼泽的时候，他们总是联想到你——橙色青蛙。雄伟的气场使你与高大的红树林融为一体，而你沉着冷静的性格则让你能适应脚踏实地的泥巴方块</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">MOSTLY B: YOU ARE A WARM FROG!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">如果全是B：你是一只白色青蛙!</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Warm%20frog%20in%20warm%20biome.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Warm%20frog%20in%20warm%20biome.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Your bright disposition matches the balmy, tropical biomes that allow you to thrive! You cannot get enough of the sun, warm weather, or slime. Just don’t forget your SPF when you’re hopping around the real world!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你开朗的性格与这温暖的环境相匹配，（即使是）热带生物群系你也可以生根发芽！你得不到足够的阳光，温暖宜人的天气或者史莱姆。不过当你在现实世界中蹦蹦跳跳的时候不要忘记涂防晒霜！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">MOSTLY C: YOU ARE A COLD FROG!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">如果全是C: 你是一只绿色青蛙</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Cold%20frog%20in%20cold%20biome.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Cold%20frog%20in%20cold%20biome.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You are one cool cat, I mean frog! There is nothing better than sinking into some powder snow, hopping across a snowy tundra, or sliding across a patch of ice in search of more slime.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你是一个精明能干的人，我的意思是指青蛙！没有什么比遁入一些细雪中，越过雪白的苔原或者划过冰块来寻找史莱姆更棒的了</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">MOSTLY D: YOU ARE… AN ALLAY??</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">如果全是D的话： 你是...呃  一只悦灵???</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Allay%20in%20mangrove%20swamp.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CYOA_Allay%20in%20mangrove%20swamp.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You seem to be a little lost but that’s probably because you were so busy collecting items that you didn’t notice that you stumbled into a frog quiz. That’s OK, everyone is welcome here – especially mobs that were voted in by the illustrious community!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你看起来似乎有点迷糊，可能是因为你忙于收集东西，然后你没有注意到你无意中闯入了一个青蛙测试中。没事，这里欢迎所有人——特别是由社区投票选出的生物！</TextBlock>
+            </Border>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-45621-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="寂华" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Sofia Dankis" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-05" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2022-06-13" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

@@ -1,0 +1,206 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 42570 生成（SPXX v2 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/deepslate-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/deepslate-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="本周方块：深板岩" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">BLOCK OF THE WEEK: DEEPSLATE</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">本周方块：深板岩</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">A deep dive into a hot block!</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">深入探讨这个热门方块！</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In the deepest parts of the overworld, where silverfish scuttle about and the air tastes stale, you’ll find that the character of the rock changes. The intense heat and pressure exerted on the stone at this level changes its structure, making it tougher and more resilient. We call this rock “deepslate”, and it’s our block of the week!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在那蠹虫乱窜、空气陈腐的主世界最深处，你肯定会发现岩石的特性发生了变化。这个深度独有的高温高压施加在石头上，使其变得更坚韧、更有弹性。我们把这种岩石叫作深板岩，它就是我们的本周方块！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Deepslate is a relatively new discovery. Mojang’s geology team first encountered it in late 2020, showing it off during Minecraft Live 2020. It was originally named “grimstone”, but after a while we opted for a different approach. Brandon Pearce, gameplay developer, explains:</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">深板岩是一个相对比较新的发现。Mojang 的地质团队在 2020 年末首次遇到它，而在 Minecraft Live 2020 期间首次展示它。这玩意最开始叫作“Grimstone”，但是不久我们就把它的名字改了。游戏开发者 Brandon Pearce 这样解释：</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/kingbdogz.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/kingbdogz.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">The reason is that we felt the name &quot;grim&quot; had too many connotations to a feeling rather than describing what it is. Generally, we don&#x27;t enforce feelings, as they should be up to player interpretation. Because of this, we opted for a name that describes the journey it took to get, as well as the location in the world. It also more accurately represents that it is a type of slate. It&#x27;s important that we follow our design principles in the game, even if grimstone sounds cooler.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">（我们改名的）理由主要是因为我们觉得“Grim”太过于注重表现情绪，而没有准确的描述出（这种方块）到底是什么。一般来说，我们不会强制（游戏内容的）感情，这是玩家自己如何诠释的事。正因此，我们选择了一个更能描述获取它的方式，以及它在世界中位置的名字。这个名字同时也更准确的表现了它是板岩（slate）的一种。在游戏中遵循我们的设计原则是很重要的，尽管 Grimstone 可能听起来更酷一点。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">—— Brandon Pearce，游戏开发者</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Deepslate can be found beginning at y-level 8, and by the time you get to y-level 0 it makes up almost the entirety of the solid blocks. Mine it out with a pickaxe and you’ll get cobbled deepslate, which can be smelted back into deepslate in a furnace or blast furnace.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">深板岩可以在 Y 轴高度低于 8 的地方找到，而且当你继续向下到 Y = 0 以下时，几乎所有的固体方块都是深板岩。用镐把它挖下来，你会得到可以送回熔炉或者高炉重新烧炼成深板岩的深板岩圆石。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/deepslate-minecraft.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/deepslate-minecraft.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">As you’re digging through the deepslate, you’re still likely to encounter the ores that you find above – they just take longer to mine, because the rock surrounding them is harder. Be wary, though – if a block of deepslate crumbles quickly under your pick, it’s probably full of holes dug by silverfish, and these strange creatures will likely attack.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">当你在深板岩中挖掘时，你同样能遇到在上层能发现的矿石——它们只是更难挖掘，因为包裹着矿物的岩石更硬一些。不过要小心——如果一块深板岩在你的镐下一触即破，那它里面可能全是蠹虫挖出的洞，这些奇怪的生物很有可能会攻击你。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Mojang’s geology teams are still investigating the area where deepslate is found, and several of those teams have gone missing recently. Survivors that did make it back arrived babbling about huge, ancient, palace-like structures deep underground, some sort of shrieking plant, and a terrifying darkness that can only be escaped by staying totally silent. It’s probably just their imagination, so once they calm down a bit, we’ll send them back down again to investigate further.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Mojang 的地质团队一直在调查深板岩出现的地区，但他们中的许多小队都失踪了。侥幸存活的幸存者回来时嘴里全是有关地底深处巨大、古老、宫殿般的建筑，某种会尖啸的植物，以及只有保持绝对安静才能逃离的可怕沉默的胡言乱语。这些很有可能全都是他们的幻觉，所以一旦他们稍作冷静，我们就把他们再送回地底作进一步研究。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/franchise/photography/places/deepslate-realworld.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/franchise/photography/places/deepslate-realworld.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: Zureks // CC BY-SA 3.0" />
+            <TextBlock Margin="0,0,0,4">图片来源： Zureks // 知识共享 署名-相同方式共享 3.0</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In the real world, deepslate is just called “slate” and forms in much the same way as it does in Minecraft - far below the ground, under conditions of extreme heat and pressure. In a few places, though, that slate has been heaved upward through the process of plate tectonics, and so you’ll find it at on the surface in a few countries – Spain, Wales, Brazil, China, and Australia.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在现实世界中，深板岩仅仅被叫作板岩，其形成方式也与 Minecraft 中的大致相同——在地下深处，且处于高温高压的条件下。不过，在某些地方，板岩由于板块运动被抬升了，所以你在某些国家的地表也能找到板岩——比如西班牙、威尔士、巴西、中国，以及澳大利亚。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Slate’s crystal structure makes it form into sheets that can be separated using special tools. The smoothness and flatness of these sheets, combined with the way they don’t absorb much water, make them really useful in roofing and floor tiles. Slate was also used in many early electrical equipment, as it doesn’t conduct electricity and is fireproof.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">板岩的晶体结构使其形成了可用特殊工具剥离下来的石板。这些石板既光滑又平坦，而且也不会吸收很多水分，因此它在屋顶和地砖上非常有用。因为板岩既绝缘又防火，它在某些早期的电气设备上也有应用。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In Minecraft, deepslate is mainly decorative. But that doesn’t stop you from making roofing and floor tiles out of it for a rustic countryside mansion feel. The only limit is your imagination!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在 Minecraft 中，深板岩主要用于装饰。但这不影响你把它做成房顶或者地砖，营造一种乡村别墅的氛围。唯一的限制就是你的想象力！</TextBlock>
+            </Border>
+            <TextBlock Margin="0,0,0,4">搬自[Minecraft.net | DEEP DIVES] 本周方块：深板岩 - 识海漫谈 - Minecraft(我的世界)中文论坛 - (mcbbs.net)</TextBlock>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-42570-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="DrLee_lihr" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-05" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2022-05-19" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

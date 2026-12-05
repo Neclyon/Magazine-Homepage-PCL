@@ -1,0 +1,165 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 162893 生成（SPXXKLP 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/tropicalfish-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/tropicalfish-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="背包盘点: 热带鱼" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本文内容按照 CC BY-NC-SA 4.0 协议进行授权，<Bold>转载本帖时须注明</Bold><Bold>原作者</Bold><Bold>以及</Bold><Bold>本帖地址</Bold>。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Taking Inventory: Tropical fish</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">背包盘点: 热带鱼</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">A tasty treat when you’re out fishing</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">外出钓鱼的风味享受</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">There are quite a lot of different types of fish in Minecraft. There are cod. There are salmon. There are pufferfish. And then there are 3,072 different types of tropical fish. Let’s roll all of those different tropical fish species into one, and call it our item of the month.</TextBlock>
+            <TextBlock Margin="0,0,0,4">Minecraft 中有各式各样的鱼，有鳕鱼，有鲑鱼，也有河豚。然后还有 3,072 种不同类型的热带鱼。就让我们把这些各种各样的热带鱼归为一类，作为本月物品展开讲述吧。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">“Wait, hold on a minute!” I hear you cry. “I demand that each of those tropical fish types gets an article of its own.” Me too, friend. But unfortunately the powers-that-be at Mojang for some reason did not want to pay me to write 3,072 articles about different kinds of fish. I’m not sure why, but you can bet that I’m logging a complaint at the highest level.</TextBlock>
+            <TextBlock Margin="0,0,0,4">“打住！你等一下，”我听到你大喊了，“我要求每种热带鱼都能有属于它们各自的话题。”我也想，朋友。不幸的是 Mojang 那无形的大手出于某种原因，并不打算委托我写 3,072 篇关于不同种热带鱼的文章。我也不知道为什么，但可以打赌的是我在以最大程度记录下我的埋怨。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/tropicalfish-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/tropicalfish-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In the meantime, let’s see what commonalities we can find among the rich biodiversity found in the Overworld’s oceans. Tropical fish appear in large groups in warm and lukewarm oceans and lush caves, as well as in mangrove swamps in Java Edition. They only thrive underwater – if you put one on land, it’ll die.</TextBlock>
+            <TextBlock Margin="0,0,0,4">与此同时，让我们来看看我们能在来自主世界海洋的生物多样性之中找到哪些共同点。热带鱼通常在暖水海洋、温水海洋以及热带鱼中结群出现，在 Java 版里也出现在红树林沼泽。它们只在水下生存 —— 如果你把它们放到陆地上，它们就会死。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You can use a bucket on one to pick it up and transport it longer distances. If killed, all of the different species will drop a single “tropical fish” item. They also have a small chance of dropping either bonemeal or bone depending on which version of the game you’re playing.</TextBlock>
+            <TextBlock Margin="0,0,0,4">你可以用桶来装载它们，以便长途携带。如果它们被杀死，所有种类的热带鱼都会掉落 “热带鱼” 物品。它们也有小概率掉落骨粉或者骨头，这取决于你游玩的游戏版本。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">As well as swinging your sword around underwater, other ways to get tropical fish include defeating guardians and elder guardians (very dangerous) and fishing (much safer). When fishing, be aware that you won’t generally catch tropical fish in a jungle biome.</TextBlock>
+            <TextBlock Margin="0,0,0,4">除了在水下挥舞你的剑，你还能通过击败守卫者与远古守卫者（非常危险）或者钓鱼（更加安全）的方式获得热带鱼物品。钓鱼时，要注意你无法在丛林群系中钓到热带鱼。<Run Foreground="{DynamicResource ColorBrushGray3}">[仅基岩版，来源Minecraft Wiki，译者注]</Run></TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Tropical fish can’t be cooked. We tried it, it tasted awful. Raw, though, they’re just about palatable – restoring one hunger and 0.2 saturation. They can also be traded with fisherman villagers, and fed to wolves – which will heal the wolf for two health points. Unlike other wolf foods, tropical fish can’t be used to breed wolves or speed up the growth of baby wolves.</TextBlock>
+            <TextBlock Margin="0,0,0,4">热带鱼不能被烹饪。我们试过，尝起来很糟糕。然而，生的热带鱼倒是差不多适口 —— 回复 1 的饥饿值 0.2 的饱和度。它们也能用来和渔夫村民交易，以及喂给狼 —— 可以回复狼的 2 的生命值。不像其他的狼的食物，热带鱼不能用来繁殖狼以及加速幼年狼的生长。<Run Foreground="{DynamicResource ColorBrushGray3}">[仅基岩版，来源Minecraft Wiki，译者注]</Run></TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/tropicalfish-realworld.jpg.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/tropicalfish-realworld.jpg.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: Fascinating Universe // CC BY-SA 3.0" />
+            <TextBlock Margin="0,0,0,4">图片来源： Fascinating Universe // 知识共享 署名-相同方式共享 3.0</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You’ll find tropical fish in the Earth’s oceans too – primarily around coral reefs. These amazing ecosystems occupy just 1% of the surface area of our planet’s seas, but host 25% of all fish species. While you might think that their bright colours would make them easy prey, you’d be surprised – a healthy coral reef is just as colourful, and they can camouflage themselves easily amongst the corals and plantlife.</TextBlock>
+            <TextBlock Margin="0,0,0,4">你也能在地球的海洋中找到热带鱼 —— 主要在珊瑚礁附近。这套惊人的生态系统仅仅占了我们星球上海洋表面区域的 1% ，却养活了所有鱼类物种的 25% 。也许你会以为它们缤纷的色彩使得它们容易被捕猎，实际上你更会惊讶 —— 健康的珊瑚礁同样五彩斑斓，这些鱼儿能在珊瑚和植物间隐蔽自己。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">“Tropical fish” isn’t a term that means much in a biological sense – it encompasses thousands of different species that can have far greater genetic differences than those that separate you from a dolphin. What they have in common is that they live in warm water, and so if they’re kept in an aquarium in a cooler climate, it will need to be heated.</TextBlock>
+            <TextBlock Margin="0,0,0,4">“热带鱼” 这个术语在生物学中并不具有太多意义 —— 它包含了上千个不同的物种，部分基因上的差异能胜过你与海豚的差异。它们的共同点便是都生活在暖水之中，所以当它们被养在位于更冷环境的水族馆内，就需要加热升温。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">As you’ve probably heard, human-caused climate change, alongside water pollution and overfishing, are making life quite difficult for coral reefs and their piscine inhabitants. This means that many tropical fish species, and the other plant and animal species that depend on them, are under threat of extinction.</TextBlock>
+            <TextBlock Margin="0,0,0,4">就像你可能听到的那样，人类导致的气候改变、水污染和过度捕捞正在使珊瑚礁以及栖息与此的鱼类的生活更加困难。这也意味着许多热带鱼种类，以及依赖它们的动植物们，也都濒临灭绝。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Luckily, Minecraft’s oceans are full of fish – and so it’s okay to take a few home in-game for your own personal aquarium. Or to feed to your wolves. Up to you, really.</TextBlock>
+            <TextBlock Margin="0,0,0,4">幸运的是，Minecraft 的海洋充满了鱼 —— 所以把它带回你游戏里的家来装饰私人水族馆也是可以的。或者也可以喂给你的狼。这取决于你自己，真的。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-162893-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="n00bt1m" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-05" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2025-06-27" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

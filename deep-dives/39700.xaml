@@ -1,0 +1,186 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 39700 生成（SPXX 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="背包盘点：刷怪蛋" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本帖最后由 Spring_Maple 于 2022-5-2 22:47 编辑</TextBlock>
+            <TextBlock Margin="0,0,0,4">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Taking Inventory: Spawn Egg</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">背包盘点：刷怪蛋</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Who laid this?</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">谁下的蛋？</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Hey you! Yes, you. Do you want a zombie? Or a skeleton? No? How about an illager? Not that either? Err... maybe a pig? What do you mean you can get a pig anywhere? Okay okay. How about a shulker, mooshroom, or a panda? Yeeees! You can have one, right here and now. All you need to do is get hold of our item of the week – the spawn egg.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">嘿！就是你！想要一只僵尸吗？……一只骷髅？不是的话……一只灾厄村民怎么样？那也不是？Emm……一只小猪？你说小猪几乎随处可见？好吧。那么一只潜影贝、哞菇或者熊猫如何？没错！你可以拥有它，就在此时，就在此地。你所需要做的一切，便是拿到我们本周介绍的物品——刷怪蛋。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Alright you got me. The spawn egg isn’t one item – it’s 69 different items at the time of writing, one for each different kind of thing you can spawn. Nice. But it makes sense to lump them together into one item because spawn eggs all do one thing, and do it expertly. They spawn creatures.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">好吧，被你逮到了。刷怪蛋不仅仅是一种物品——截至本文编写时，他们包括69种不同的物品，每一种都对应着它们可以生成的不同生物类型。这很不错，不过将它们合并成同一种物品也很合理。因为刷怪蛋们专精于唯一一件事情——生成各种生物。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Let’s back up a moment - where did these things even come from? Spawn eggs were added to Minecraft all the way back in Minecraft version 1.1, which is one of very few Minecraft versions that does have a fancy name like “The Adventure Update” or “Caves &amp; Cliffs”. It was released in 2012, and – fun fact – is the only major release of the game that didn’t actually introduce any new blocks. Not sure how we let that one through.</TextBlock>
+            <TextBlock Margin="0,0,0,4">让我们退一步说——这些玩意儿从何而来？刷怪蛋自从Minecraft version 1.1起，便被添加到了Minecraft之中。那可是极其罕见的拥有像 “冒险更新” 或者 “山崖与洞穴”这样响当当大名的版本之一。这个版本于2012年发布，并且有趣的是——这是唯一一次没有带来任何新方块的大版本发布。不知道我们是如何让它过审发出来的。</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Spawn eggs are impossible to get hold of without using cheats or Creative Mode, but they’re pretty easy to use once you have one. Just hit the use button while aiming at any surface, and the mob in question will spawn immediately. You can’t throw them like regular eggs, but you can put them in dispensers for automatic mob-spawningusing redstone circuitry.</TextBlock>
+            <TextBlock Margin="0,0,0,4">刷怪蛋是一只不可获取的物品（除非你作弊或者开了创造），但是当你能搞到一个的话，使用它却极其简单。只需对准任何一个表面按下使用键，对应的生物便会在一刹那间出现。虽然你并不能把他们当做普通的鸡蛋扔出去，但是你可以将其放入发射器中，从而实现基于红石的全自动生物生成系统。</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Perhaps you’re feeling like you want something cute in your life and you want *baby* animals to spawn. No problem. Aim at an existing mob with your spawn egg, hit use, and you’ll get a baby version. Adorable! Oh, and if you’re lucky enough to find a spawner in a dungeon or something, then you can use a spawn egg on it to change what creature spawns. Yes, you can fill adungeon with chickens.</TextBlock>
+            <TextBlock Margin="0,0,0,4">也许你更喜欢生活中有更多的萌物，并且想生成一些“幼年”的生物？没问题。使用刷怪蛋瞄准一只已有的生物，并按下使用键，随之而来你将得到一只生物的宝宝。好可爱鸭！如果能有幸在地牢之类的地方发现一个刷怪笼，你便可以使用刷怪蛋来改变它的生成内容。没错，你可以在地牢里面塞满小鸡！</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-realworld.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/spawnegg-realworld.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: HTO / CC BY 3.0" />
+            <TextBlock Margin="0,0,0,4">图片来源： HTO / CC BY 3.0</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Almost all animals in the real world also have spawn eggs. Some of them, like birds and spiders, lay those eggs and you can pick them up and hold them and have them on toast. Some, like mammals (including humans), keep their eggs inside their bodies and give birth to babies instead.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在真实世界中，几乎所有的生物都拥有自己的卵。其中的一部分，就像小鸟和蜘蛛，可以产下那些可以被捡起、把玩甚至夹在两片面包里吃掉的蛋。而另一部分，就像哺乳动物（包括人类），将卵子保护在身体之中，并产下后代。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">The largest recorded eggs come from whale sharks, which measure 30cm by 14cm by 9cm and generally hatch inside the mother. The smallest known bird egg is that of the bee hummingbird - it weighs half a gram – though the eggs of reptiles, fish, amphibians and insects can be far, far smaller.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">当前人类已知最大的卵来自于鲸鲨，尺寸为30*14*9厘米，并且一般在母体内部孵化。当前已知最小的鸟蛋来自于蜂鸟——他只有0.5克重。但是，爬行动物、鱼类、两栖动物以及昆虫的卵还能更小，更小……</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Eggs are an important part of human culture all around the world, representing life and rebirth, healing and protection. Decorating eggs is very common too, for the same reason. Egg collecting was once a popular hobby in Europe, but collecting wild eggs is now banned in many places because it threatens endangered and rare species.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">蛋是全世界人类文化的重要组成部分，代表着生命与新生，治疗与保护。正因为此，装饰蛋也是十分常见的。收集各种动物的蛋曾经是欧洲地区的一大流行爱好。但是在很多地区，收集野生动物的蛋现在已经被禁止了，因为这将会威胁到濒危和稀有物种。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In Minecraft, there are rare mobs but none are endangered. So go ahead and collect as many spawn eggs as you want to!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">不过，在Minecraft中，尽管有许多稀有的生物，但是没有濒危物种。所以尽管去收集想要的刷怪蛋吧！正如你所愿！</TextBlock>
+            </Border>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-39700-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="cutemiku" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-05" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2022-01-06" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>
