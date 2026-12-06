@@ -188,6 +188,10 @@ class Converter:
             kind, local = _split_tag(child.tag)
             if local in ("FlowDocument", "Section", "TextBlock", "Paragraph"):
                 out.extend(self.inline_children(child))
+            elif kind == "" and local == "Underline" and self._is_link_underline(child):
+                # 链接下划线改由 MyTextButton 的 .link 样式自绘，避免 Underline 内联断线
+                for sub in child:
+                    out.append(self._inline_control(self.convert_element(sub, link=True)))
             elif kind == "" and local in INLINE_TAGS:
                 out.append(self.convert_inline(child))
             elif kind == "pcl" and local in PCL_INLINE_CONTROLS:
@@ -197,6 +201,19 @@ class Converter:
             if child.tail and child.tail.strip():
                 out.append(_run(child.tail))
         return out
+
+    @staticmethod
+    def _is_link_underline(el: ET.Element) -> bool:
+        """<Underline> 只包着 PCL 内联按钮、没有散落文字时，视为链接下划线"""
+        if (el.text or "").strip() or len(el) == 0:
+            return False
+        for child in el:
+            kind, local = _split_tag(child.tag)
+            if kind != "pcl" or local not in PCL_INLINE_CONTROLS:
+                return False
+            if (child.tail or "").strip():
+                return False
+        return True
 
     def convert_inline(self, el: ET.Element) -> ET.Element:
         _, local = _split_tag(el.tag)
@@ -219,7 +236,7 @@ class Converter:
         return holder
 
     # ---- 元素 ----
-    def convert_element(self, el: ET.Element) -> ET.Element:
+    def convert_element(self, el: ET.Element, link: bool = False) -> ET.Element:
         kind, local = _split_tag(el.tag)
         tag = "pclcontrols:" + local if kind == "pcl" else local
         attrs = self.expand_style(el, self.convert_attributes(el))
@@ -230,7 +247,10 @@ class Converter:
         # 内联链接：原模板的负 margin 会把行距压小，交给 .inline 样式统一补偿
         if kind == "pcl" and local in PCL_INLINE_CONTROLS:
             attrs.pop("Margin", None)
-            attrs["Classes"] = "inline"
+            attrs["Classes"] = "inline link" if link else "inline"
+            if link:
+                # .link 会把按钮设成次要色，链接仍用主文字色
+                attrs["IsSecondary"] = "False"
 
         if local == "Line":
             return ET.Element("Border", {
