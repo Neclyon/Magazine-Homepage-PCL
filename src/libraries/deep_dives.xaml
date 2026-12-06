@@ -1,4 +1,4 @@
-<!-- 博文专栏：DEEP DIVES 翻译帖列表，条目由 modules/deep_dives.py 抓取生成 -->
+<!-- 博文专栏：博文列表，由 modules/deep_dives.py 生成 -->
 <local:MyCard>
     <StackPanel Style="{StaticResource ContentStack}">
         ${$DeepDives}

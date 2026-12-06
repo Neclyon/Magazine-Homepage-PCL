@@ -12,6 +12,7 @@ output/Custom.axaml）。原 Custom.xaml 原封不动留给原版 PCL。
   * pack:// 资源 → avares://PCL.Launcher/Assets/...；ToolTip → ToolTip.Tip
   * 图标 SVG 路径挪进 sys:String 资源（校验器不接受 Logo 直接写路径数据）
 """
+# 此文件及 AXAML 转换逻辑基本是 AI 搓的，没有办法保证稳定性。
 
 from __future__ import annotations
 
@@ -190,6 +191,7 @@ class Converter:
                 out.extend(self.inline_children(child))
             elif kind == "" and local == "Underline" and self._is_link_underline(child):
                 # 链接下划线改由 MyTextButton 的 .link 样式自绘，避免 Underline 内联断线
+                # 见 issue #11
                 for sub in child:
                     out.append(self._inline_control(self.convert_element(sub, link=True)))
             elif kind == "" and local in INLINE_TAGS:

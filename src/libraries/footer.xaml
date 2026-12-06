@@ -1,4 +1,4 @@
-<!-- 页脚：制作信息与功能按钮 -->
+<!-- 页脚信息卡片 -->
     <local:MyCard Margin="0,10,0,14">
         <Border BorderBrush="{DynamicResource ColorBrush2}" Margin="-0.6" CornerRadius="5" BorderThickness="0,0,0,10">
             <StackPanel>
@@ -6,9 +6,9 @@
                     <StackPanel>
                         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,4">
                             <TextBlock FontSize="18" Foreground="{DynamicResource ColorBrush2}">
-                                <Bold>PCL2 杂志主页</Bold>
+                                <Bold>PCL 杂志主页</Bold>
                             </TextBlock>
-                            <local:MyIconTextButton ColorType="Highlight" Margin="4,0" Text="${$VersionID}" ToolTip="当前版本号(非git), 点击复制" EventType="复制文本" EventData="${$VersionID}"
+                            <local:MyIconTextButton ColorType="Highlight" Margin="4,0" Text="${$VersionID}" ToolTip="当前版本号（非 Git），点击复制" EventType="复制文本" EventData="${$VersionID}"
     LogoScale="1.1" Logo="${$Icon|version}" />
                         </StackPanel>
                         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,10">
@@ -21,7 +21,15 @@
                                 <Underline>
                                     <local:MyTextButton EventType="打开网页" EventData="https://zh.minecraft.wiki">中文 Minecraft Wiki</local:MyTextButton>
                                 </Underline>
-                                <Run>中“本周页面”板块以及 </Run>
+                                <Run>中“特色条目”板块、</Run>
+                                <Underline>
+                                    <local:MyTextButton EventType="打开网页" EventData="https://klpbbs.com">苦力怕论坛</local:MyTextButton>
+                                </Underline>
+                                <Run>、</Run>
+                                <Underline>
+                                    <local:MyTextButton EventType="打开网页" EventData="https://news.bugjump.net/static">新闻主页（API）</local:MyTextButton>
+                                </Underline>
+                                <Run>以及 </Run>
                                 <Underline>
                                     <local:MyTextButton EventType="打开网页" EventData="https://baike.baidu.com">百度百科</local:MyTextButton>
                                 </Underline>。
@@ -42,7 +50,7 @@
     LogoScale="1" Logo="${$Icon|feedback}"/>
                         <local:MyIconTextButton HorizontalAlignment="Left" Text="刷新" ToolTip="刷新主页" EventType="刷新主页"
     LogoScale="0.9" Logo="${$Icon|refresh}"/>
-                        <local:MyIconTextButton HorizontalAlignment="Left" Text="鸣谢" ToolTip="鸣谢人员名单及其联系方式" EventType="弹出窗口" EventData="${$Text|thanks}"
+                        <local:MyIconTextButton HorizontalAlignment="Left" Text="鸣谢" ToolTip="鸣谢人员" EventType="弹出窗口" EventData="${$Text|thanks}"
     LogoScale="0.9" Logo="${$Icon|credits}"/>
                     </StackPanel>
                 </Grid>
