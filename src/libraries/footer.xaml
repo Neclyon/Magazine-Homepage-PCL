@@ -27,12 +27,13 @@
                                 </Underline>
                                 <Run>、</Run>
                                 <Underline>
-                                    <local:MyTextButton EventType="打开网页" EventData="https://news.bugjump.net/static">新闻主页（API）</local:MyTextButton>
+                                    <local:MyTextButton EventType="打开网页" EventData="https://news.bugjump.net/static">新闻主页 API</local:MyTextButton>
                                 </Underline>
                                 <Run>以及 </Run>
                                 <Underline>
                                     <local:MyTextButton EventType="打开网页" EventData="https://baike.baidu.com">百度百科</local:MyTextButton>
-                                </Underline>。
+                                </Underline>
+                                <Run>。</Run>
                             </TextBlock>
                         </StackPanel>
                         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="-8,0,0,10">

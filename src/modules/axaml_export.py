@@ -121,12 +121,16 @@ def _attr_name(name: str) -> str:
 
 
 def _esc(text: str) -> str:
+    # 属性值里的裸换行会被 XML 解析器规整成空格，必须写成字符引用才留得住
     return (text.replace("&", "&amp;").replace("<", "&lt;")
-            .replace(">", "&gt;").replace('"', "&quot;"))
+            .replace(">", "&gt;").replace('"', "&quot;")
+            .replace("\r\n", "&#10;").replace("\r", "&#13;")
+            .replace("\n", "&#10;").replace("\t", "&#9;"))
 
 
 def _run(text: str) -> ET.Element:
     return ET.Element("Run", {"Text": text})
+
 
 
 class Converter:
