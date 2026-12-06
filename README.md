@@ -7,8 +7,9 @@
 ## 内容:  
  
 - [中文 Minecraft Wiki](https://zh.minecraft.wiki) 特色条目摘录； 
-- Minecraft 版本新闻卡片（数据来自新闻主页 API）； 
-- 历史上的今天（数据来自百度百科）。 
+- Minecraft 版本新闻卡片（数据来自[新闻主页](https://news.bugjump.net/static) API）； 
+- [Minecraft.net](https://minecraft.net) DEEP DIVES 博文翻译（来自[苦力怕论坛](https://klpbbs.com)）
+- 历史上的今天（数据来自[百度百科](https://baike.baidu.com)）。 
  
 ## 工程结构 
  
@@ -39,20 +40,20 @@ uv run main.py
  
 ## 使用指导 
  
-- 使用预设（仅官方 PCL）   
+- 使用预设（推荐）  
   1. 打开 PCL 启动器（请更新至最新版本）。 
   2. 转到“设置”-“个性化”页面。 
   3. 下滑，在“主页”卡片选择“预设”。 
   4. 在多选框内，选择杂志主页。 
   5. 回到启动页即可看到杂志主页。 
  
-- 使用联网更新（兼容 PCL CE） 
+- 使用联网更新  
   1. 打开启动器。 
   2. 转到“设置”-“个性化”页面。 
   3. 下滑，在“主页”卡片选择“联网更新”。 
   4. 在地址栏内输入以下地址： 
   ``` 
-  https://gh-proxy.com/https://github.com/Neclyon/Magazine-Homepage-PCL/raw/output/Custom.xaml 
+  https://magazine.neclyon.dev
   ``` 
   5. 回到启动页即可看到杂志主页。
  
@@ -64,8 +65,8 @@ uv run main.py
 - [Light-Beacon](https://github.com/Light-Beacon)  
   
 ### 测试人员  
-- Essdak1986 (1837750594 @QQ)   
-- tu_xing (2480379448 @QQ)   
+- Essdak1986 (1837750594) @ QQ   
+- tu_xing (2480379448) @ QQ   
   
 ## License 
  
