@@ -1,0 +1,354 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 43914 生成（SPXX v2 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-header-spaced.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-header-spaced.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="遇见青蛙" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本帖最后由 玄铁 于 2022-8-16 13:44 编辑</TextBlock>
+            <TextBlock Margin="0,0,0,4">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">MEET THE FROG</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">遇见青蛙</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">A deep dive into frogs and the surprising things they used to eat!</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">深入了解青蛙，和它们吃的古怪东西！</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Hide your beloved pet slimes, because the frogs are hopping your way! The Wild Update is coming soon, which means these little amphibians (and some other new friends) will soon find a place in your worlds, and hopefully your hearts. But before you welcome someone into your base, it’s customary to get to know them a bit – so I chased down our very own Vanilla Gameplay Developer, Alexander Östman, to chat a bit about our new sticky-tongued friends.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">快把你的小可爱史莱姆藏在背后，因为青蛙蹦蹦跳跳地来啦！荒野更新即将正式上线，这也就意味着这些小巧可爱的两栖动物 (当然还有其他的 新朋友)将会很快来到你的世界里，希望也能进入你的心里。但在你把某人请进家里之前，习惯上来讲，最好要对他们有一点了解 – 于是我请来了我们自己的原版玩法设计师，Alexander Östman，来聊一聊这位舌头黏黏的新朋友。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Let’s start at the beginning: when did the idea of frogs first come up?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">我们从头开始：将青蛙加入游戏的想法究竟是什么时候产生的？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: A while back，both the goat and the frog were in the same mob vote，but the goat won – so my personal headcanon is that this is the frog’s comeback after losing to the goat！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander：就在前一阵子，青蛙和山羊进了同一个生物投票里，不过山羊赢了投票 – 所以我个人的想法是，这次的加入是青蛙输给山羊后的卷土重来！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">On a more serious note, when planning The Wild Update, we knew we wanted to have mangrove swamps in there, and it made sense to introduce the frogs at the same time since they would live there. They were also the optimal mob to make the existing swamps more interesting and create a connection to the mangrove swamps.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">更严肃的原因是，我们在规划荒野更新的时候，知道红树沼泽会被加进来，于是把青蛙一块加进来就显得很有意义了，因为毕竟青蛙就是住在那的嘛。说到让已有的沼泽群系变得更加充满生气，并与红树沼泽建立起联系的最佳人选，毫无疑问是青蛙了。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Also, it’s not a big leap to add frogs to Minecraft because they’re such iconic animals and we could use more amphibians in Minecraft. We added the axolotl in Caves &amp; Cliffs: Part I, but I think we could always have more real-life amphibians. It’s also cool to add really fascinating made-up mobs, but I really like the touch of realism you get with mobs inspired by real life.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">同时，加入青蛙也绝非什么你游史上的一大步，因为青蛙实在是太有标志性了。同样的，我们也能在 Minecraft 里添加更多两栖生物。虽然已经在洞穴与山崖的第一部分更新中添加了美西螈，但我觉得我们还应该再添加一些其他真实存在的两栖生物。虽说加入一些幻想的怪物属实炫酷的不行，但我真的很喜欢这种受现实生物启发的生物所带来的真实感。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">THE FROGS WERE EATING THE GOATS AND WE WERE VERY PLEASED.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">青蛙怒吞山羊，我们欣喜若狂。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">（青蛙吃掉了山羊，我们对此十分满意）</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">—— Alexander Östman，混账策划</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">So how come frogs eat slimes? They don’t seem particularly appetizing, but maybe the frogs are onto something!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">所以为什么青蛙要吃史莱姆呢？史莱姆这东西感觉没那么好吃啊，是不是青蛙发现了一些我们从未发现过的东西？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: The slimes are natural inhabitants of swamps, and we knew that’s where the frogs would live too. So why not just have the frogs eat the smallest slime? And then we started prototyping and thought it was super fun how the frog would eat the slime and then burp out a slime ball.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 史莱姆本来就是沼泽的原住民，而且我们知道青蛙现在也会住在那了。那为什么不直接让青蛙去吃小型史莱姆呢？我们接下来构想原型的时候想到，如果青蛙吃掉史莱姆之后吐出一个粘液球，那可真是好玩的要死。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Additionally, we knew that there would be different variants of frogs, and we wanted each of them to have something unique about them – so we came up with the froglights. We thought it would be cool to have a block that emits light and is similar in appearance to its corresponding frog. But how would the frog produce it? We figured that if the frogs ate small slimes, they could also eat the small magma cubes since they’re very similar in appearance. Basically, if a frog sees a small magma cube it thinks it’s a small slime and thinks to itself “Yeah, I know those are yummy!” and eats it. Once it realizes its mistake, it spits out a cool shiny block!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">另外呢，我们知道青蛙会有很多变种，并且想让每个变种都有属于自己独一无二的地方  - 于是我们想到了蛙明灯的点子。如果能为每种青蛙设计一个与其外观相对应的发光方块，那简直太酷了。但是该怎样让青蛙产生这种方块呢？我们想到，如果青蛙会去吃小型史莱姆，由于外观上十分相似，那么他们也一定会去吃小型岩浆怪。大概就是说，如果一只青蛙看到了一个小型岩浆怪，它会把它当做小型史莱姆，自言自语道 “对，就是你，我知道你很好吃！” 接下来便吞掉了它。一旦这青蛙意识到了自己的错误，它就会吐出一个炫酷的发光方块了！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Aww! Such simple creatures. But slimes weren’t the mob they were supposed to eat initially...</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">啊哦！真是天真图样图森破的生物啊。但是一开始史莱姆似乎并不是青蛙要吃的生物呢...</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: No, the original idea was for them to eat fireflies, but when the community let us know that they can be poisonous to many real-world frogs, we started working on a new source of food – slime and magma cubes. We did something similar with parrots back in the day. They originally ate chocolate chip cookies, but you should never feed a parrot chocolate in real life because it’s very poisonous to them.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 确实，最早的点子是想让青蛙去吃萤火虫，但当我们从社区那里了解到萤火虫对现实中很多青蛙都有毒性时，我们就开始寻找新的食物来源 – 那就是现在的史莱姆和岩浆怪。这和我们前几天对鹦鹉做的事类似。本来他们会去吃巧克力曲奇，但在现实世界中，巧克力对鹦鹉是剧毒的，所以不要喂他们哦~</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">After we made that design change for the frogs, the scope for fireflies was smaller. When we had to choose where to put our efforts for this update, we decided to keep working on other features that we felt added more value to the game.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在我们作出这一设计上的变更后，萤火虫也就变得更加无足轻重了。当选择应当在哪里投入精力时，我们决定将精力放在我们觉得对游戏更有意义的其他特性上。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Somewhere along the way, there was another mob that the frogs developed an appetite for. Can you walk us through what that was and what happened behind the scenes?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">与此同时，似乎青蛙对另一种生物产生了兴趣。你能告诉我这种生物是什么，以及这背后的故事吗？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: When I first implemented the eating behavior, the frog was hardcoded to only eat the slime. But when we came up with the froglights, we had to extend that to other entities, namely magma cubes.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 第一次加入捕食行为的时候，青蛙被硬编码为只能吃史莱姆。但当蛙明灯的想法被提出之后，我们不得不将这个范围扩展到其他实体，也就是岩浆怪。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">So decided to make the “eat mob” behavior of the frogs to be editable for our creators, so they could also allow the frogs to eat different mobs if they wanted to, or even create new mobs that could eat any other mob. When testing this behavior, I made the frogs able to eat goats just because I thought it’d be funny – and it worked! The frogs were eating the goats and we were very pleased.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">所以我决定要让青蛙 “吃掉生物” 的这一行为能被我们的社区创作者编辑，这样一来，如果他们愿意的话，就能让青蛙去吃不同的生物了，甚至创造一种能吃掉其他所有生物的生物也没有问题。我在测试这一行为的时候，让青蛙能吃掉山羊，纯粹是因为我觉得这很好玩 – 而且这确实奏效了！正如我们预想的，青蛙吃掉了山羊，我们对此感到十分满意。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Not long after that, we shipped the first beta release of the frog. It was a great success, people loved the frog and we were getting some amazing feedback. We posted about it in the afternoon Swedish time and I watched people reacting to it on Twitter until I went to bed. It was really great.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在那之后不久，我们发布了带有青蛙的第一个测试版本。这是一个很大的成功，人们很喜欢这只青蛙，我们持续不断地收到很棒的反馈。我们在瑞典的下午时间发布了这个版本，直到上床睡觉，我都一直在刷推特看人们的反应。真的很棒啊。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">The day after, I woke up to a message telling me to take a look at Twitter. When I did, I saw that a community member had posted a video of frogs going around eating goats! They even had a huge goat farm and the frogs were picking them off one by one. Turns out I forgot to remove the code that made frogs eat goats for the beta release! I literally fell off my chair laughing, I was SO embarrassed, but it was also absolutely hilarious.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">第二天，我一起床就看到一条让我看看推特的消息。当我真去看的时候，我看到了一位社区成员发了一条青蛙跑来跑去吃山羊的视频！他们甚至建了一个巨大的山羊农场，里面的青蛙正一只只地把山羊挨个吃掉。这就是说我忘了把青蛙吃山羊的代码从测试版里删掉了！我真的乐得从椅子上摔了下去，简直尴尬透顶，不过这特性也真的很搞笑。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">I, of course, then immediately fixed it, but the funny thing is I got so much pushback from the community when the fix came in! So many people tagged me saying that I shouldn’t have removed such a cool feature and that they wanted the goat-eating frogs back. To this day, someone occasionally tags me to bring back the goat-eating frog. It’s even become a bit of an inside joke in our team.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">当然，我马上就把这 bug 修了，有趣的是这个修复发下去的时候，社区不愿意了！一大堆人告诉我说我就不应该把这个炫酷的特性给删掉，他们还是想要那个能吃山羊的青蛙。直到今天，依然时不时地会有人告诉我把吃山羊的青蛙加回来。这甚至都快成了我们团队的内部笑话了。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-muddy.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-muddy.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">The best frog is a muddy frog.</TextBlock>
+            <TextBlock Margin="0,0,0,4">泥巴青蛙绝对是最棒的</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">I might as well quit writing now because I’m not topping that story. Can you tell me more about the different kinds of frogs?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">这种不登大雅之堂的逸闻还是到此停笔为好。关于不同种类的青蛙，你有什么想要告诉我的嘛？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: Yes, in short, we have the cold, warm, and temperate frog, and then the froglights are verdant, pearlescent, and ochre respectively. The temperate frog is the default one that spawns in regular swamps, and it gives you an ochre froglight. The verdant froglight comes from the cold frog, which you get by taking a tadpole to a cold environment, and the pearlescent froglight comes from the warm frog, which spawns in warm places.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 好的，简单来说，现在我们有寒带，温带和热带的青蛙变种，他们产生的的蛙明灯的颜色分别是翠绿色，浅紫色和浅黄色。在一般的沼泽里默认会生成热带变种的青蛙，它产生的蛙明灯是浅黄色的。绿色的蛙明灯来自寒带变种，把蝌蚪带到寒冷环境中培养就可得到这样的青蛙，浅紫色的蛙明灯来自温带变种，生成在温暖的地方。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">We thought a lot about the right frog and froglight names, I think we had names like “tropical frog” and “warm frog”, we bounced a lot of ideas. But after a lot of discussions, we thought that we should keep it simple and just give them names based on their environments for the frogs, and their colors for the blocks.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">我们想了很多“正确的”青蛙和蛙明灯的名字，我们想过一些类似于 “热带青蛙” 和 “温带青蛙”的名字，还有很多一些其他的点子。但在一番讨论之后，我们觉得还是应该尽量让这些名字保持简单，按照青蛙生活的环境给青蛙命名，并按照蛙明灯的颜色给这些方块命名。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">We focused a lot on the froglight blocks because those names would actually show up in the player inventory, for example, green was fairly simple: “verdant” comes from “verde”, which is the Spanish word for “green”, or at least a shade of green. Then, we have the ochre froglight, which is a cool name for a murky orange-yellow color. The white froglight was especially tricky – we talked about a lot of different words like “blanc” but they didn’t really feel right. At some point, I think it was Cory [Scheviak, Gameplay Designer, editor&#x27;s note] who said: How about “pearlescent”? And we knew immediately that it was the winner.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">我们在蛙明灯方块的命名上下了很大功夫，因为这些名字确确实实地会出现在玩家的背包里，举个例子，绿色的蛙明灯命名起来很简单：“verdant（翠绿色）” 一词来自于“verde”，是西班牙语中表示“绿色”的单词，或者说至少是一抹绿色吧。然后就是“ochre（赭石色)”的蛙明灯，这个词对于这种橙黄色简直再合适不过了。白色的蛙明灯是最难搞的 – 我们讨论了很多类似“blanc”的词语，但是听起来总是有点奇怪。在某个时刻，好像是 Cory [Scheviak，玩法设计师，编者注] 说： “pearlescent（珠光色）” 这个名字如何？我们马上知道这个名字赢下了这场激烈的命名争夺战。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">How do you get the different kinds of frogs?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">该怎样得到不同种类的青蛙呢？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: We wanted it to be quite simple and intuitive for players, so we just thought the place where the tadpole grows into a frog determines the type of frog it becomes. You could lure the frogs to a specific region and set up your farm there so they produce tadpoles. But the easiest way is to just take a bucket and put a tadpole in it, then bring it to a biome of your choice and have it grow up there.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 我们希望这个过程对玩家来说尽可能的简单而直观，于是就让蝌蚪变成青蛙的地方来决定他们所变成青蛙的种类了。你可以把青蛙带到某个特定区域，建立你的农场，让青蛙在那里产下蝌蚪。不过要说最简单的办法，那就是弄个桶装点蝌蚪进去，然后把他们带到你选好的想让他们变成青蛙的生物群系即可。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">How do you see the frog impacting players’ gameplay once it reaches everyone?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">当青蛙走入千家万户时，你怎样看待这对玩家游玩的影响呢？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: I think the frog is completely adorable. I think it’s ideal for farming slime balls, of course. Even more so though, frogs eating magma is the only way to obtain froglight blocks in Survival. I’m sure that a lot of players will be using frogs for this. We didn&#x27;t really have that many light-emitting blocks of different colors in the game, so I think froglights will come in handy as a cool decorative block that acts as a light source as well. I’m envisioning players gathering frogs to use them to get lots and lots of froglight blocks for their builds. Because the frogs come in different variants and some require a bit of adventuring to obtain, there’s also a nice collectible aspect to the frog.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander:青蛙本身就很可爱呀。当然，用来弄个史莱姆农场也是再好不过的。更重要的是，生存模式下获取蛙明灯方块的唯一途径就是青蛙吃岩浆怪。我敢肯定会有一大批玩家拿青蛙来干这个。原版游戏里本身就没有多少发光的彩色方块，所以我觉得蛙明灯将会成为很不错的装饰性方块和光源。我也期待着能有玩家收集大量的青蛙，用他们获得一批又一批的蛙明灯方块来修建筑。正因青蛙具有很多变种，某些变种需要经历艰难的探险才能取得，青蛙还是有很大的收藏价值的。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Froglight blocks also are an organic substance since they’re organisms that have been digested and then spat out by the frog, so naturally they have a very unique and organic look. It’s also a pretty unique way of obtaining a new block, you need to work together with the frog to get it, which is a gameplay mechanic I’m very happy with.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">因为蛙明灯是被青蛙吞进去消化又吐出来的东西，他们也是一种纯天然无公害的有机材料，所以自然而然的，他们拥有着非常独特且自然的外观。获取这种方块的方法也很独特，你需要和青蛙一起合作才能获得，这是我特别喜欢的机制。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-froglights.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-froglights.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">The froglights glowing in the night!</TextBlock>
+            <TextBlock Margin="0,0,0,4">夜晚熠熠生辉的蛙明灯！</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-froglight-heart.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/frogs-froglight-heart.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Why yes, I am an artist. Why do you ask?</TextBlock>
+            <TextBlock Margin="0,0,0,4">没毛病，咱就是个艺术家。问这个干嘛？</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">What is your favorite thing about the frogs?</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">你最喜欢青蛙的那一点？</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Alexander: The eating animation looks so snappy and so cool, Chi [Wong, Vanilla 3D Artist] really did an amazing job with it! Whenever you see a frog walking up to a slime and going schhhhlup it’s 100% how we envisioned it when we were brainstorming the frog and it’s absolutely hilarious. He did an amazing job with capturing that snappy motion and it’s such a fun thing to see.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">Alexander: 青蛙的捕食动画看起来真的很爽快，Chi [Wong，原版3D美术] 在这块着实下了很大功夫！每当你想到青蛙走到史莱姆面前，发出啧啧啧啧啧啧的声音开始捕食， 这就是我们头脑风暴时构想出的滑稽样子。他完美地捕捉下了这个细腻的动作，真的很好玩。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">I also think the sounds they make are so cool and derpy! The frog is quite simple compared to mobs like the warden, which is much more complex and is one of the coolest things we’ve ever created in Minecraft. But I actually like the simplicity of the frog because it just jumps, eats stuff, and makes funny noises, and has all these amazing animations that make it really fun and charming. All these small touches made it turn out even better than we envisioned it at the beginning.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">我也觉得青蛙们发出的声音又炫酷又笨拙！和像监守者一类更加复杂的生物相比，青蛙实在是太简单了，但却绝对是我们在 Minecraft 中创造过最酷的生物。不过我反倒更喜欢青蛙这种简单的生物，因为它只会跳来跳去，吃掉东西，发出一些有趣的声音，还有着让这一切变得有趣且魅力无穷的动画。这些小细节让这一切都比我们原先预想的要好得多。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Thank you so much for your time, Alexander! Now I’m even more excited to actually meet the frogs.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">非常感谢你能抽出这些时间，Alexander！现在我更期待真正在游戏里和青蛙碰个面了！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Catch your very own frogs on June 7, when The Wild Update is unleashed upon the Overworld!</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">6月7日荒野更新发布后，别忘了去主世界抓一只属于你的青蛙哦！</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">【原帖：[Minecraft.net | DEEP DIVES] 遇见青蛙 - 识海漫谈 - Minecraft(我的世界)中文论坛 - (mcbbs.net)】</TextBlock>
+            </Border>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-43914-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="苦力怕553" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Cristina Anderca" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-11" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2022-05-30" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

@@ -1,0 +1,192 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 162655 生成（SPXXKLP 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/game-characters/mm_eg_header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/game-characters/mm_eg_header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="动物园: 远古守卫者" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本帖最后由 n00bt1m 于 2025-7-12 14:12 编辑</TextBlock>
+            <TextBlock Margin="0,0,0,4">本文内容按照 CC BY-NC-SA 4.0 协议进行授权，<Bold>转载本帖时须注明</Bold><Bold>原作者</Bold><Bold>以及</Bold><Bold>本帖地址</Bold>。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Mob Menagerie: Elder Guardian</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">动物园: 远古守卫者</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">A mob that gives you the evil eye!</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">向你投以恶魔之眼的怪物！</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Exploring an ocean monument is not for the faint-hearted. As you approach its prismarine walls, you’ll be swarmed by guardians – hostile aquatic mobs, covered in spikes, which fire laser beams at intruders. But deep in the briniest corners of the monument lurks an even greater threat – one with the power to prevent players from destroying its home. Today, we’re getting acquainted with the ELDER  guardian, the <Bold>elder guardian</Bold>, our mob of the month.</TextBlock>
+            <TextBlock Margin="0,0,0,4">探索海底神殿一事并非胆小者所能触及。当你接近海晶石墙，你会被一群守卫者围住 – 水生的敌对生物，浑身遍布尖刺，会向入侵者发射激光。但在这神殿里，充斥海水的深处，还潜藏着一个更为巨大的威胁 —— 能够阻止玩家破坏他们家的力量。今天，就来让我们了解下本月的生物，更为长老的守卫者：<Bold>远古守卫者</Bold>。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Elder guardians were added to Minecraft in the Bountiful Update, way back in September 2014. This patch brought lots of new features for mapmakers, but it also added new stone types, rabbits, armor stands, and the ocean monument structure that the elder guardian calls home.</TextBlock>
+            <TextBlock Margin="0,0,0,4">远古守卫者于 2014 年 9 月的缤纷更新中加入至 Minecraft。本次更新带来了许多针对地图制作的新特征，同时也带来了许多新的石头种类，兔子，盔甲架，以及被远古守卫者作为家的海底神殿。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/elderguardian-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/elderguardian-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Elder guardians aren’t as zippy as their young progeny – they won’t flee as you approach. Instead, they’ll turn their big, baleful eye towards you and stare. Before long, you’ll see a targeting laser which charges for a few seconds, going from purple to bright yellow. Once charged, the elder guardian will fire it and it’ll flash green and deliver up to 12 damage points. Pro tip: try to swim out of range while it’s charging.</TextBlock>
+            <TextBlock Margin="0,0,0,4">远古守卫者远不像他们年轻的后代那样活跃 —— 当你接近它们时并不会逃走。相反地，它们会用巨大、凶恶的眼睛直勾勾地盯住你。不久，你会看见一束索敌的激光持续充能几秒钟，由紫色转变为亮黄色。一旦充能完毕，远古守卫者将会发射激光，激光会瞬闪变绿，并造成最高 12 点伤害。专业提示：在它充能时尽可能跑出射程。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">You’ll also see that elder guardians are covered in spikes which extend when the creature is threatened. Hitting it with a melee weapon when the spikes are extended will hurt pretty bad, so try to either wait until they’re retracted or use a ranged weapon instead.</TextBlock>
+            <TextBlock Margin="0,0,0,4">你同样会注意到远古守卫者全身覆盖尖刺，当它受到威胁时尖刺会扩张。倘若尖刺扩张时用近战武器攻击它，攻击者自身会受到高额的反甲伤害，所以最好等到尖刺缩回再进行攻击，或是直接使用远程武器。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Don’t try to dig your way out either – elder guardians will inflict Mining Fatigue III on any player within about 50 blocks, even underground, even if the player is invisible. This reduces attack speed a bit and mining speed a lot, making it almost impossible to tunnel your way out.</TextBlock>
+            <TextBlock Margin="0,0,0,4">也不要试着挖出一条逃路 —— 远古守卫者会对 50 格方块内的任何玩家附加挖掘疲劳III的效果，即使是在地下，或是任何不可见的玩家。这会略微降低攻击速度，以及大幅度降低挖掘速度，让你几乎不可能遁地逃生。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Here’s Jens explaining how the creature was created:</TextBlock>
+            <TextBlock Margin="0,0,0,4">让我们来听听 Jens 解释这个生物是如何创作出来的：</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/archive/86426a2a5d937dec8b16d0406f0dc884-Jens.png" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/archive/86426a2a5d937dec8b16d0406f0dc884-Jens.png" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">During the development of the ocean monument I had a problem. I wanted the pyramid to feel like a maze, so you have to figure it out to get the treasure, but the bad – and good! – thing about Minecraft is that you can just rebuild everything. So the solution would always be just to knock your way through. And I didn’t want to make the pyramid indestructible because that’s also not fun in Minecraft. So after a couple of ideas we decided to have a boss guardian that would have a spell effect that would slow everything down. That was why the elder guardian was added. Essentially it&#x27;s just a stronger guardian and it has this spooky spell that like, pops up in your face. The reason I added it was to show the source of the slowdown effect and where it came from. I didn’t want to just add the effect, I wanted to show it as well. So I intentionally made it so that, this ghost thing that shows up in front of you? It’s actually there, so another player can actually see when you get it. It’s not just a screen effect. It doesn’t happen very often but it’s there.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在开发海洋神殿的期间，我有一个问题。我想让整个神殿感受起来像个迷宫，所以你要亲身摸索去找到宝藏，事情有好也有坏！—— 考虑到 Minecraft 是个能重建几乎所有东西的游戏，所以单纯的解决方案很可能是埋头挖出一通路。而我也不想让整个神殿不可破坏，这样就失去了 Minecraft 的乐趣。提出这么几个想法后，我们决定做出一个首领守护者，让它有着减速任何事物的魔法效果。这便是为什么远古守卫者会加入游戏。根本上来讲它是个强大的守卫者，有着幽灵般的魔咒像是，一瞬间突你脸上。我添加这个突脸效果的理由便是展示减速效果的源头以及来处。我不想只是附加减速效果，我还想展示出效果。所以我有意地这么去做，故意让这个鬼魂般的东西浮现在你面前。它就在这，所以其他玩家也能看见你中了这个效果。它不只是个单纯的屏幕效果，不时常发生，但也确实在此发生。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">If you can defeat one, you’ve got a chance of getting some decent loot – including prismarine shards, sponges, and tide armor trim, as well as some random fish and some experience orbs.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">如果你能打败一个远古守卫者，你将有机会得到一些不错的战利品 —— 包括海晶碎片、海绵、潮汐盔甲碎片，以及随机的鱼和一些经验球。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">JENS &#x27;JEB&#x27; BERGENSTEN</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">延斯·“Jeb”·伯根斯坦</TextBlock>
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">If you can defeat one, you’ve got a chance of getting some decent loot – including prismarine shards, sponges, and tide armor trim, as well as some random fish and some experience orbs.</TextBlock>
+            <TextBlock Margin="0,0,0,4">如果你能打败一个远古守卫者，你将有机会得到一些不错的战利品 —— 包括海晶碎片、海绵、潮汐盔甲碎片，以及随机的鱼和一些经验球。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/elderguardian-realworld.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/elderguardian-realworld.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: Throast // CC BY-SA 4.0" />
+            <TextBlock Margin="0,0,0,4">图片来源： Throast // 知识共享 署名-相同方式共享 4.0</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">We know a fair bit about what lives below the waves on Earth, and no-one has found an elder guardian yet outside of Minecraft. Assuming that continues to be the case, the closest thing we’ve found is an enormous and mysterious creature called the Colossal Squid.</TextBlock>
+            <TextBlock Margin="0,0,0,4">我们对地球的波涛之下居住何物有着相当的了解，且没有人在 Minecraft 之外发现过远古守卫者。假设以这个前提条件为出发点，我们现今所发现的最接近远古守卫者的生物，是一种巨大且神秘的生物，叫做大王酸浆鱿。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">These strange creatures live in the oceans around Antarctica, and grow to at least 10 metres long and half a tonne. I say “at least” because we don’t actually know very much about them – catches are extremely rare, and even then it’s usually not adults that are caught.</TextBlock>
+            <TextBlock Margin="0,0,0,4">这些奇怪的生物生活在南极洲附近的海洋内，且至少能生长到10米长、半吨重。我之所以说“至少”是因为我们对其并不是很了解 —— 人们极少捕获到大王酸浆鱿，即便捕到也通常不是成年态。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">What we do know, however, is that they have the largest eyes of any known creature to have ever existed – and that’s where they share a kinship with the elder guardians. Colossal squid eyes have an estimated diameter of up to 40cm – making them up to twice the size of a standard bowling ball.</TextBlock>
+            <TextBlock Margin="0,0,0,4">尽管如此，我们所知道的，就是它们的眼睛在已知现存物种当中是最大的 —— 这也是它们与远古守卫者有着“亲属关系”的地方。大王酸浆鱿的眼睛预估直径多达 40cm —— 是标准保龄球尺寸的两倍多。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">I’m pretty sure elder guardian eyes are bigger than that. But it’s still impressive! Next time you go bowling, imagine an eye that’s twice as big, and then – if you haven’t fled in terror – how much easier it would be to knock over pins with it. Maybe this is why they no longer let me into the local bowling alley?</TextBlock>
+            <TextBlock Margin="0,0,0,4">我敢肯定，远古守卫者的眼睛远大于此。但这仍然令人印象深刻！当你下次去打保龄球时，想象一个保龄球两倍大的眼睛，然后 —— 如果你没有在恐惧中逃跑 —— 用它来撞保龄球瓶会有多么容易。可能这也是为啥他们禁止我进入本地的保龄球场？</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-162655-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="n00bt1m" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-11" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2025-06-26" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

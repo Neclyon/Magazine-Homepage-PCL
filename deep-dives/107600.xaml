@@ -1,0 +1,196 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 107600 生成（SPXX v2 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/brush-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/brush-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="背包盘点：刷子" />
+            </Border>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">TAKING INVENTORY: BRUSH</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">背包盘点：刷子</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Brush up on your archaeology</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">古迹之旅刷刷刷</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">In the  Trails &amp; Tales  update, we introduced a new feature to Minecraft! Well, we introduced many features, but I’m thinking of Archeology . Archeology will let you dig into the history of the world around you, uncovering ancient traces of past civilizations to learn more about how they lived.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">在足迹与故事更新中，我们向 Minecraft 里加入了一个全新的玩法！好吧，我们这次加入了很多玩法，不过我这里要说的主要还是考古。通过考古，玩家能够深入发掘周围世界的历史，探寻往昔文明的古老痕迹，理解他们的生活方式。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">But here’s the thing about ancient traces of past civilizations – they’re kinda fragile. You can’t expect to preserve these treasures if you&#x27;re smacking them around with a shovel. No, you’ll need to take a little more care with them, caressing the dust and dirt off with our item of the week: <Bold>the brush</Bold> .</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">而关于古迹有一点需要说明 —— 它们相当的脆弱。显然你不能指望使用用锹来乱挖乱砸。事实上，你应该更加小心的对待它们，用本周我们要介绍的物品就能擦去上面的灰尘：那就是<Bold>刷子</Bold>。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/games/minecraft/screenshots/brush-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/games/minecraft/screenshots/brush-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">To make a brush, you’ll need a stick, a copper ingot, and a soft feather to do the actual brushing. Line them up in that order from bottom to top in a crafting grid, and you’re ready to go.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">要想制作一个刷子，你需要准备一根木棍、一块铜锭，以及一根柔软到能够用来刷扫的羽毛。在合成窗格里将它们按由下至上的顺序排列成一条直线，这样就做成了。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Next, you’ll need to find some suspicious sand or suspicious gravel. Try looking around desert wells, pyramids, ocean ruins, or trail ruins. Found some? Great – but don’t break it! Instead, whip out your brush and start brushing away with the use button.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">接下来，你需要找到一些可疑的沙子或沙砾。你可以试试前往沙漠水井、沙漠神殿、海底遗迹或是古迹废墟并在那里展开搜索。你已经找到了？太好了！但不要急着打破它们！相反的，你应该拿起刷子，按下“使用”键，将上面的浮尘渐渐扫去。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">As you do, you’ll see an item start to emerge. It might be a pottery shard, which can be combined with other matching shards to make a full pot. Or it might be another random item, which will no doubt tell you a little more about the people that once lived there.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">当你这样做时，你可以看到里面逐渐露出一个物品。它可能是一个陶罐碎片，可以和其它碎片拼合成一个完整的陶罐。它也可能是一个其它的物品，毫无疑问，这些物品也能揭开古代人生活方式的一角。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Like other tools, brushes have durability and will eventually break. You can combined two damaged brushes together into one to repair their durability, or apply the mending or unbreaking enchantments to avoid this.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">和其它工具一样，刷子也有耐久度，最终也会损坏。你可以将两个损坏的刷子合成到一起来进行修复，也可以在刷子上附魔经验修补或耐久来延缓损坏的过程。</TextBlock>
+            </Border>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/franchise/photography/things/brush-realworld.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/franchise/photography/things/brush-realworld.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: France3470 // CC BY 2.5" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">图片来源： France3470 // 知识共享 署名 2.5</TextBlock>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">The word “archaeology” is a mix of two old Greek words – “archaia”, which means “ancient things”, and “logos” which means “knowledge” or “theory”, so it’s basically about getting knowledge or building theories about the past by looking at ancient things.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">“Archaeology” 这一单词由两个希腊词汇合成而来 —— “archaia” 意为 “古老的事物”，而 “logos” 意为 “知识” 或 “理论”，所以“考古”就是指从观察古代文物从而获取知识或者建立关于历史的理论。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Funnily enough, archaeology itself is pretty old. Back in 550 BCE, King Nabonidus of Babylon excavated ruins from the Akkadian Kingdom from about 2200 BCE – about 1600 years before. That’s a similar timespan to us digging up Viking remains today. We know this because he wrote about it on a clay cylinder, which in turn was excavated in 1854, in the foundations of a ziggurat in Ur.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">值得一提的是，考古这一件事本就历史悠久。早在公元前550年，巴比伦王朝的那波尼德斯王就曾发掘了约公元前2200年的阿卡德王国的旧址 —— 这当中间隔了大约 1600 年。时间跨度约相当于我们今天去挖掘维京人的遗骸。而我们之所以知道这一点，是因为他把它写在了一个粘土圆筒上，而这个圆筒又于1854年在乌尔一座金字塔的地基上被挖掘出来。</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Unfortunately, King Nabonidus was so distracted by his archaeological hobby that he didn’t spend enough time on his day job – ruling the Babylonian empire. As a result, it was conquered about 10 years later by the Achaemenid Empire of Cyrus the Great. So let that be a lesson to any Minecrafters getting too deep into their archaeology – keep an eye on your surroundings, or you might find yourself in the midst of an Illager raid, with nothing to fend them off except a brush.</TextBlock>
+            </Border>
+            <Border Style="{StaticResource Quote}">
+                <TextBlock Margin="0,0,0,4">然而，那波尼德斯王过分痴迷于古代文物，而几乎荒废了内务 —— 巴比伦王朝终日疏于管理。最终在十年后被阿契美尼德帝国的居鲁士大帝征服。这对于那些太过沉迷于考古的 Minecraft 玩家来说无疑是一个教训 —— 注意你周围的环境，否则你可能会发现自己身处一个村庄袭击中，但手上真的只有两把刷子。</TextBlock>
+            </Border>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-107600-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="Don Trueno" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-11" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2023-07-06" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

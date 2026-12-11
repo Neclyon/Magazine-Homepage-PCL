@@ -1,0 +1,164 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 156113 生成（SPXXKLP 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="背包盘点：诡异菌钓竿" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本文内容按照 CC BY-NC-SA 4.0 协议进行授权，<Bold>转载本帖时须注明</Bold><Bold>原作者</Bold><Bold>以及</Bold><Bold>本帖地址</Bold>。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Taking Inventory: Warped Fungus on a Stick</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">背包盘点：诡异菌钓竿</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Leading your strider to victory</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">带领你的炽足兽走向胜利</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">It had to arrive eventually. After years of writing about every item in Minecraft, it’s finally time to put everyone’s second-favorite branch-mounted delicacy in the spotlight. Our item of the month is the <Bold>warped fungus on a stick</Bold> .</TextBlock>
+            <TextBlock Margin="0,0,0,4">该来的还是得来。在这几年写了关于Minecraft的每样物品后，终于来到了把大家第二喜欢、又延展在木棍上的美味佳肴置于聚光灯下的时候了。我们的本月物品是<Bold>诡异菌钓竿</Bold>。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">This extremely specific item was added to the game in the Nether Update, released in June 2020. As its name indicates, this update dramatically reworked Minecraft’s warmest dimension, adding new biomes, mobs, a new tier of equipment, and of course plenty of new blocks and items.</TextBlock>
+            <TextBlock Margin="0,0,0,4">这个极度独特的物品被加入到于2020年6月发行的下界更新中。正如其名，本次更新显著地重制了 Minecraft 中最温暖的维度，添加了新的群系、生物、一套新的装备，当然还有许多新方块与物品。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">One of the mobs added in that update was the strider, which got its own spotlight in this article . Striders skate across the surface of lava lakes, and can be fitted with a saddle so that they can carry players with them – their toes kept juuuust above the fire.</TextBlock>
+            <TextBlock Margin="0,0,0,4">其中一个添加于那次更新的生物便是炽足兽，且在 这篇文章 中大展光彩。炽足兽在岩浆的表面如滑冰般踱步，并且能装备一个鞍以供玩家乘坐 – 他们的脚下可是一片火海。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">But there’s a problem. Striders... well. Let’s just say that they weren’t very close to the front of the queue when brains were being handed out. They tend to wander around aimlessly, which isn’t very helpful when you’re fleeing a horde of piglins and need to get across some lava in a hurry.</TextBlock>
+            <TextBlock Margin="0,0,0,4">但有个问题。炽足兽…嗯。咱就直说它们并不是十分接近大脑发展的梯队前沿。它们更倾向于漫无目的地游荡，在你想逃离一大部落的猪灵且急需越过岩浆湖的时候，可能帮不上什么忙。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Luckily, there’s a tasty treat that all striders will respond to – warped fungus. Why they love the stuff, I do not know. Perhaps it’s connected to that aforementioned lack of gray matter. Whatever the reason, wave some fungus around near a strider and it’ll come running striding.</TextBlock>
+            <TextBlock Margin="0,0,0,4">幸运的是，有这样道美食是所有炽足兽都会接应的 – 诡异菌。为什么它们喜欢这玩意儿，我可不知道。可能是因为它们缺少神经灰质吧。不管什么原因，把这些菌类放在炽“足”兽周围晃来晃去，它们就会变成炽“跑”兽。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Then what? I’ll tell you – pop a saddle on the strider, hop aboard and then attach that fungus to a fishing rod and dangle it in front of the strider. You’ll quickly discover that it goes wherever you point it.</TextBlock>
+            <TextBlock Margin="0,0,0,4">所以怎么做？我来告诉你 – 把鞍放在炽足兽身上，骑上去，然后把诡异菌挂在钓鱼竿上且挂在炽足兽面前。你很快就会发现它会走向任何你所指着的方向。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-recipe.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/wfoas-recipe.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Normally this is the part of the article where I would tell you about some sort of real-world equivalent to warped fungus on a stick, but I searched Wikipedia at length and could not come up with anything even remotely similar.</TextBlock>
+            <TextBlock Margin="0,0,0,4">通常来说文章的这部分我会告诉你一些现实世界中近似诡异菌钓竿的事，但我查了维基百科很长时间，找不到任何哪怕是那么一点类似的东西。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">So instead, let’s talk about a few of the subtleties to grasp about steering your fiery new steed. First, going out of the lava will mean your strider gets cold and will move much slower. When this is the case you’ll see the poor thing shivering. To get off safely, park your strider in the lava by the shoreline, and point your aim at the block you want to step onto before dismounting.</TextBlock>
+            <TextBlock Margin="0,0,0,4">所以换个说法，让我们来谈谈骑乘你火热的新坐骑时需要掌握的一些微妙之处。首先，骑离岩浆会让你的炽足兽变冷变慢。这种情况下你会看到你的可怜小家伙浑身颤抖。为了安全地下座，先把你的炽足兽停在岩浆海的海岸线上，并在下座前指向你想站着的方块上。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Second, you can gee up your strider by hitting the use button while holding your warped fungus on a stick, bringing the fungus closer to the strider’s mouth and letting them take a little nibble. This will spur them on faster, but remove a little durability from the item. Once all the fungus is nibbled away, it’ll turn back into a regular fishing rod. You can combine two damaged items in an anvil to create one repaired one.</TextBlock>
+            <TextBlock Margin="0,0,0,4">其次，当你手握诡异菌钓竿时，你可以按使用键来激励炽足兽，也就是把诡异菌放在炽足兽嘴边并让它们小咬一口。这会刺激它们加速，但也会消耗物品的一点点耐久度。一旦诡异菌被一点一点啃完了，它就会变成一个普通的钓鱼竿。你可以在铁砧上合并两个损耗的（相同类型的）物品以获得一件全新修复的。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Finally, warped fungus on a stick can be enchanted – you can get Unbreaking, Mending, or the unlucky Curse of Vanishing. If you spend a lot of time in lava lakes atop a strider, it might well be worth spending the XP to level up your warped fungus on a stick.</TextBlock>
+            <TextBlock Margin="0,0,0,4">最后，诡异菌钓竿可以被附魔 – 你可以附魔耐久，经验修补，或者是不幸的消失诅咒。如果你要花大把时间在岩浆中的炽足兽顶上，那最好还是花点等级去升级你的诡异菌钓竿。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Now if you’ll excuse me and my little friend, we’re off to stride into the sunset. Wait... this is the Nether... which way does the sun set again?</TextBlock>
+            <TextBlock Margin="0,0,0,4">那么请失陪了，我要和我的小朋友大步走向日落了。等等…这里是下界…太阳又从哪边落下？</TextBlock>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-156113-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="n00bt1m" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-11" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2025-01-24" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>

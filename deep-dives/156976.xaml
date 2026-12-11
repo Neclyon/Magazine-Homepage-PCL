@@ -1,0 +1,164 @@
+<!-- 由 src/modules/deep_dives 自苦力怕论坛帖 156976 生成（SPXXKLP 排版），请勿手改 -->
+<StackPanel Margin="0,-10,0,0"
+            xmlns:sys="clr-namespace:System;assembly=mscorlib"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
+    <StackPanel.Resources>
+        <Style TargetType="StackPanel" x:Key="ContentStack">
+            <Setter Property="Margin" Value="20,20,20,20"/>
+        </Style>
+        <Style TargetType="Image" x:Key="InnerImage">
+            <Setter Property="MaxHeight" Value="500"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H1">
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Margin" Value="0,10,0,10"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H2">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H3">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush4}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H5">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Margin" Value="0,3,0,5"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="H7">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,2,0,2"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrushGray3}"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Quote">
+            <Setter Property="BorderThickness" Value="5,0,0,0"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush4}"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="imgTitle">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#FF777777"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+        <Style TargetType="Border" x:Key="HeadImageBorder">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="4"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="MaxHeight" Value="140"/>
+        </Style>
+        <Style TargetType="Border" x:Key="TitleBorder">
+            <Setter Property="Margin" Value="0,-20,-1,10"/>
+            <Setter Property="Background" Value="{DynamicResource ColorBrush3}"/>
+            <Setter Property="Width" Value="170"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="CornerRadius" Value="7"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource ColorBrush2}"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="TitleBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource ColorBrush7}"/>
+            <Setter Property="Width" Value="180"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+            <sys:String x:Key="CreeperIcon">M213.333333 128a85.333333 85.333333 0 0 0-85.333333 85.333333v597.333334a85.333333 85.333333 0 0 0 85.333333 85.333333h597.333334a85.333333 85.333333 0 0 0 85.333333-85.333333V213.333333a85.333333 85.333333 0 0 0-85.333333-85.333333H213.333333z m0 64h597.333334c11.754667 0 21.333333 9.578667 21.333333 21.333333v597.333334c0 11.754667-9.578667 21.333333-21.333333 21.333333H213.333333c-11.754667 0-21.333333-9.578667-21.333333-21.333333V213.333333c0-11.754667 9.578667-21.333333 21.333333-21.333333z m64 106.666667a21.333333 21.333333 0 0 0-21.333333 21.333333v128a21.333333 21.333333 0 0 0 21.333333 21.333333h149.333334v-149.333333a21.333333 21.333333 0 0 0-21.333334-21.333333h-128z m149.333334 170.666666v85.333334h-64a21.333333 21.333333 0 0 0-21.333334 21.333333v160a32 32 0 1 0 64 0V704h213.333334v32a32 32 0 1 0 64 0V576a21.333333 21.333333 0 0 0-21.333334-21.333333h-64v-85.333334h-170.666666z m170.666666 0h149.333334a21.333333 21.333333 0 0 0 21.333333-21.333333v-128a21.333333 21.333333 0 0 0-21.333333-21.333333h-128a21.333333 21.333333 0 0 0-21.333334 21.333333v149.333333z</sys:String>
+    </StackPanel.Resources>
+    <local:MyCard>
+        <StackPanel Style="{StaticResource ContentStack}">
+            <Border Style="{StaticResource HeadImageBorder}">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/game-characters/chicken-header.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/game-characters/chicken-header.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <Border Style="{StaticResource TitleBorder}">
+                <TextBlock Style="{StaticResource TitleBlock}" Text="动物园: 鸡" />
+            </Border>
+            <TextBlock Margin="0,0,0,4">本文内容按照 CC BY-NC-SA 4.0 协议进行授权，<Bold>转载本帖时须注明</Bold><Bold>原作者</Bold><Bold>以及</Bold><Bold>本帖地址</Bold>。</TextBlock>
+            <Border Height="1" Margin="0,8" Opacity="0.5" Background="{DynamicResource ColorBrush2}" />
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">DEEP DIVES</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">Mob Menagerie: Chicken</TextBlock>
+            <TextBlock Style="{StaticResource H2}" TextAlignment="Center">动物园: 鸡</TextBlock>
+            <TextBlock Style="{StaticResource H7}" TextAlignment="Center">Your barnyard buddy</TextBlock>
+            <TextBlock Style="{StaticResource H5}" TextAlignment="Center">你的谷仓同伴</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">I don’t think Minecraft’s chickens get enough credit. When it comes to the game’s farmyard animals, they’re the most underrated of the lot. Cows give leather for armor and milk to void potion effects. Sheep give wool – crucial for making an early-game bed. Pigs look at you in that adorable way. But the chickens – what are you gonna do with feathers and eggs, besides terrorizing your friends with it?</TextBlock>
+            <TextBlock Margin="0,0,0,4">我不觉得 Minecraft 的鸡得到了足够的赞誉。当提到游戏里的农场动物时，它们是最被低估的。牛能提供制作护甲的皮革和消除药水效果的牛奶。羊能提供羊毛 – 对制作游戏前期的床十分重要。猪能用可爱的眼神看着你。但是鸡 – 除了能吓唬你朋友，你还能打算用它们的羽毛和鸡蛋做什么？</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Luckily, Mojang Studios has vested in me a great power – the power to decide which animal in Minecraft’s diverse ecosystem will be crowned mob of the month. So this is where the fightback begins. The start of the chicken’s long road back to becoming the ruler of the coop, the baron of the barnyard, the monarch of the meadow, the... [Editor: get on with it!]</TextBlock>
+            <TextBlock Margin="0,0,0,4">幸运的是，Mojang 工作室给予了我强大的权力 – 决定哪个在 Minecraft 多元生态系统中的动物能加冕本月生物的权利。所以这便是反击战的开端。这漫长之路的开端，就让鸡成为鸡笼的统者，谷仓的男爵，牧场的帝…[主编: 憋讲恁那废话！]</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Chickens. Chickens are our <Bold>mob of the month! </Bold>Bwok!</TextBlock>
+            <TextBlock Margin="0,0,0,4">鸡。鸡就是我们的<Bold>本月生物！</Bold>邦邦!</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/chicken-ingame.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/chicken-ingame.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">These feathery cluckers have been roaming the Overworld for a very long time – since July 2010 to be exact, when the seventh Seecret Update added them to the game. That makes them as old as jukeboxes and music discs. And they nearly broke the game! They’re found in most grassy biomes, including most forests. You won’t tend to find them on mountains, in deserts, or in the snow.</TextBlock>
+            <TextBlock Margin="0,0,0,4">这些浑身羽毛咯咯叫的家伙们已在主世界漫游了很长时间 – 确切地，从 2010 年 7 月，即第七个 秘密更新 被添加至游戏时。这也让它们跟唱片机和唱片一样老。而且它们几乎毁了这个游戏！它们主要栖息在覆盖草的群系，包括大多数森林。在山上、沙漠里或是雪地里，你往往找不到它们。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Chickens are simple creatures – they spend most of their time pecking around in search of seeds, and if you come along holding seeds then they’ll happily follow you around instead. You can feed them those seeds to breed them.They can’t fly exactly, but they can flap their wings in midair so that they fall slow enough to avoid fall damage. Adult chickens will lay an egg every five to ten minutes, which can be thrown to (sometimes) hatch a new chicken.</TextBlock>
+            <TextBlock Margin="0,0,0,4">鸡是种简单的生物 – 它们通常花时间啄来啄去找种子吃，且当你手持种子时会开心地跟随你。你可以用这些种子繁殖它们。确切地说，它们不会飞，但它们能在半空中拍打它们地翅膀以缓慢下落，从而避免摔落伤害。成年鸡每五至十分钟会下一颗蛋，投掷这些蛋 (有时) 能够孵化一只全新的小鸡。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">There’s something else I need to make you aware of. Minecraft’s baby zombie population has somehow figured out a way to ride chickens, and zombified piglins have taken this trick to the Nether, too. These terrifying cavalry can run like the wind, fit through tiny gaps, and don’t take fall damage. If you hear a late-night cluck then be on your guard.</TextBlock>
+            <TextBlock Margin="0,0,0,4">还有别的一件事我要提醒你。Minecraft 的幼年僵尸不知怎的找到了一种骑上鸡的方法，而且幼年僵尸猪灵也把这个把戏带到了下界。这些恐怖的骑士能像风一般奔跑，能穿梭极小的空袭，还能不受到摔落伤害。如果你在半夜听到声鸡叫，就得保持警惕了。</TextBlock>
+            <Border MaxHeight="480" HorizontalAlignment="Center" CornerRadius="7" ClipToBounds="True" Margin="0,6">
+                <Border.Background>
+                    <ImageBrush ImageSource="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/chicken-realworld.jpg" Stretch="UniformToFill" />
+                </Border.Background>
+                <Image Source="https://www.minecraft.net/content/dam/minecraftnet/franchise/photography/things/chicken-realworld.jpg" Opacity="0" Stretch="Fill" />
+            </Border>
+            <TextBlock Style="{StaticResource imgTitle}" Text="Image credit: Jason Thompson // CC BY 2.0" />
+            <TextBlock Margin="0,0,0,4">图片来源： Jason Thompson // 知识共享 署名 2.0</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Did you know that chickens exist in the real world too? Madness, I know! They were domesticated about <Bold>8,000 years ago</Bold> from a species of tropical fowl living in Southeast Asia. They made it to India about 7,000 years ago, the Middle East about 4,000 years ago, and Europe about 2,700 years ago. They didn’t arrive in North America until about 500 years ago, though.</TextBlock>
+            <TextBlock Margin="0,0,0,4">你知道鸡也存在于现实世界中吗？嗐，我当然知道！它们大约在 <Bold>8000 年前</Bold> 由生活在东南亚的热带家禽驯化而来。它们大约在 7000 年前流通至印度，4000 年前流通至中东，随后约 2700 年前被送至欧洲。然而直到 500 年前它们才到达北美洲。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Today, chickens are the most common bird on the planet – there are about 26.5 billion of them, meaning that there are more than three times as many chickens as people. They’re mostly kept for food purposes – eggs and meat. A hen bred for laying can produce more than 300 eggs per year, and if they’re not slaughtered then they tend to live between five and ten years.</TextBlock>
+            <TextBlock Margin="0,0,0,4">今天，鸡是这个星球上最常见的鸟类 – 约有 265 亿只，意味着它们比人口数量的三倍还要多。它们绝大多数用于食物生产 – 鸡蛋和鸡肉。一只用于产卵的母鸡一年可以生产 300 颗蛋，且未被屠宰的话能够存活约五至十年。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">Chickens are also found widely in folklore, religion and literature. They’re one of the twelve creatures of the Chinese zodiac. They’re associated with the Shinto sun goddess Amaterasu, and the Hindu war god Kartikeya. They feature in the Yoruba creation story, and foretell Ragnarök in Norse mythology. They’re a “symbol of light” for Zoroastrians, and they pop up plenty of times in the Bible.</TextBlock>
+            <TextBlock Margin="0,0,0,4">鸡也常见于民间创作、宗教和文学。它们是中国十二生肖之一，也与神道教的天照大神、印度教的战神卡尔凯蒂耶有关。它们在约鲁巴语创作故事、挪威神话中的拉格纳克预言中占有地位。它们是琐罗亚斯德教教徒中“光的象征”，也在圣经中出现过多次。</TextBlock>
+            <TextBlock Margin="0,0" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}">We’ve not seen Minecraft’s chickens pop up yet in the writings of the villagers or  the illagers. But if the evidence of the real world is anything to go by, then surely it’s only a matter of time!</TextBlock>
+            <TextBlock Margin="0,0,0,4">我们从没见过 Minecraft 的鸡出现在村民或是灾厄村民的写作中。但要是现实世界中的考据能成为依据，那肯定只是时间问题！</TextBlock>
+            <StackPanel Margin="0,0,0,20">
+                <Grid Margin="0,10,20,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <local:MyIconTextButton Grid.Column="0" Text="访问原址" ToolTip="在苦力怕论坛查看本贴" EventType="打开网页" EventData="https://klpbbs.com/thread-156976-1-1.html" LogoScale="1.05" Logo="{StaticResource CreeperIcon}" VerticalAlignment="Center" HorizontalAlignment="Left" />
+                    <Path Grid.Column="1" Width="20" Height="20" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M640 416h256c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H480c-35.36 0-64-28.48-64-64V640h128c53.312 0 96-42.976 96-96V416zM64 128c0-35.36 28.48-64 64-64h416c35.36 0 64 28.48 64 64v416c0 35.36-28.48 64-64 64H128c-35.36 0-64-28.48-64-64V128z m128 276.256h46.72v-24.768h67.392V497.76h49.504V379.488h68.768v20.64h50.88V243.36H355.616v-34.368c0-10.08 1.376-18.784 4.16-26.112a10.56 10.56 0 0 0 1.344-4.16c0-0.896-3.2-1.792-9.6-2.72h-46.816v67.36H192v160.896z m46.72-122.368h67.392v60.48h-67.36V281.92z m185.664 60.48h-68.768V281.92h68.768v60.48z m203.84 488l19.264-53.632h100.384l19.264 53.632h54.976L732.736 576h-64.64L576 830.4h52.256z m33.024-96.256l37.12-108.608h1.376l34.368 108.608h-72.864zM896 320h-64a128 128 0 0 0-128-128v-64a192 192 0 0 1 192 192zM128 704h64a128 128 0 0 0 128 128v64a192 192 0 0 1-192-192z" />
+                    <TextBlock Grid.Column="2" Margin="6,0,0,0" Text="n00bt1m" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <Path Grid.Column="3" Width="20" Height="20" Margin="16,0,0,0" VerticalAlignment="Center" Fill="{DynamicResource ColorBrushGray3}" Stretch="Uniform" Data="M14 21v-3.075l5.525-5.5q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.5 5.5zM4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13q.925 0 1.825.113t1.8.362L12 17.1V20zm16.575-4.6l.925-.975l-.925-.925l-.95.95zM12 12q-1.65 0-2.825-1.175T8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12" />
+                    <TextBlock Grid.Column="4" Margin="6,0,0,0" Text="Duncan Geere" FontSize="14" VerticalAlignment="Center" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Text="最后更新: 2026-12-11" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                    <TextBlock Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="2" Margin="16,4,0,0" Text="源日期: 2024-12-13" FontSize="12" Foreground="{DynamicResource ColorBrushGray3}" />
+                </Grid>
+            </StackPanel>
+        </StackPanel>
+    </local:MyCard>
+</StackPanel>
